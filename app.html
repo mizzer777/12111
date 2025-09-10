@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>On Mind — Main</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app.min.css" />
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav">
+      <button class="mini" data-go="F1">Ф1</button>
+      <button class="mini" data-go="F2">Ф2</button>
+      <button class="mini" data-go="F3">Ф3</button>
+      <button class="mini" data-go="F4">Ф4</button>
+    </nav>
+    <a class="home" href="index.html" aria-label="На интро">Стоп</a>
+  </header>
+
+  <main class="layout">
+    <section class="main" id="main"></section>
+    <aside class="history" aria-label="История">
+      <div class="history-title">История (5)</div>
+      <ul id="historyList" class="history-list"></ul>
+    </aside>
+  </main>
+
+  <footer class="controls">
+    <button id="autoBtn" class="btn" aria-pressed="false">Авто</button>
+    <button id="resetBtn" class="btn">Сброс</button>
+    <button id="nextBtn" class="btn btn-primary">Далее</button>
+    <button id="settingsBtn" class="btn settings-round" title="Настройки" aria-label="Настройки" aria-haspopup="dialog" aria-controls="settingsPanel">⚙️</button>
+  </footer>
+
+  <script src="app.min.js"></script>
+</body>
+</html>

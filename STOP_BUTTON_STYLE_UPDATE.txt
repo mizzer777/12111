@@ -1,0 +1,13 @@
+This package was auto-updated to force the top-right Stop button to white background and black text.
+
+What was done:
+1) Appended a CSS override block to main CSS files (styles.css, app.css) to enforce:
+   - background: white, text: black, subtle border
+   - absolute positioning at top-right (top: 10px; right: 10px)
+   - stronger hover and z-index
+   Selectors used: #stop-button, .stop-button, .stopBtn, button[data-role="stop"]
+
+2) Injected id="stop-button" into any <button> that renders "Stop" or has aria-label="Stop" (where missing),
+   so the CSS override reliably hooks to the element.
+
+If the app already positions header UI, you can remove the positioning rules from the override block.
